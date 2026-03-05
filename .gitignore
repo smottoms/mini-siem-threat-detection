@@ -1,0 +1,4 @@
+__pycache__/
+alerts/alerts.log
+*.pyc
+.env

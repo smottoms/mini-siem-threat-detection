@@ -1,0 +1,6 @@
+{
+  "name": "Failed RDP Login",
+  "event_id": 4625,
+  "logon_type": 10,
+  "message": "Failed RDP login detected"
+}

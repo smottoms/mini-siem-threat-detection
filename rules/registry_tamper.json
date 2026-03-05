@@ -1,0 +1,11 @@
+{
+  "name": "Registry Tampering Detected",
+  "event_id": 13,
+  "watch_keys": [
+    "run",
+    "runonce",
+    "policies",
+    "powershell"
+  ],
+  "message": "Registry tampering detected"
+}

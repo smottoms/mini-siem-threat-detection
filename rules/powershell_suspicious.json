@@ -1,0 +1,12 @@
+{
+  "name": "Suspicious PowerShell",
+  "event_id": 4104,
+  "indicators": [
+    "encodedcommand",
+    "iex",
+    "invoke-expression",
+    "downloadstring",
+    "base64"
+  ],
+  "message": "Suspicious PowerShell Activity"
+}
